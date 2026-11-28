@@ -128,6 +128,6 @@ print_title("7. WHY TEXT PREPROCESSING IS IMPORTANT")
 print_table(["Reason", "Explanation"], [
     ["Consistency", "'Happy', 'happy' and 'happy!' become the same word"],
     ["Removes noise", "Links, punctuation and stop words carry little meaning"],
-    ["Smaller vocabulary", "Lemmatization joins forms of a word (thanks -> thank)"],
+    ["Smaller vocabulary", "Lemmatization joins forms of a word (days -> day)"],
     ["Better AI results", "Models learn from clean, meaningful words"],
 ])
